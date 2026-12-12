@@ -1,0 +1,4 @@
+sagemaker==2.249.0
+scikit-learn==1.4.2
+pandas>=1.5,<3
+jupyterlab>=4,<5

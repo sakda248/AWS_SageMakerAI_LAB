@@ -1,0 +1,3 @@
+# For an instructor-provisioned 3.0.x tracking server. Change the pin to match your server.
+mlflow==3.0.0
+sagemaker-mlflow
