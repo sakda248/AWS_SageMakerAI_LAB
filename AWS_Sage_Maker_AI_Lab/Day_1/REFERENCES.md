@@ -8,3 +8,9 @@
 - MLflow client setup: https://docs.aws.amazon.com/sagemaker/latest/dg/mlflow-track-experiments.html
 - MLflow registration sync: https://docs.aws.amazon.com/sagemaker/latest/dg/mlflow-track-experiments-model-registration.html
 - Optional instructor-only CI/CD demonstration: https://github.com/aws-samples/amazon-sagemaker-from-idea-to-production/blob/master/05-templatize-deployment.ipynb and additional-topics in that repo. Do not execute its provisioning steps inside the adapted v2 kernel. Full AWS project creation needs separate permissions and resources. Other optional ideas: A/B variants, BYOC, Model Monitor schedule and automatic MLflow registry synchronization (not implemented in this package).
+
+One requirements.txt lists all workshop dependencies. Normal notebook checkpoints use it as constraints (-c) and install only the requested libraries. The recovery command -r installs the complete set only if needed.
+
+
+## V23 compatibility note
+V23 PyArrow hotfix: install pyarrow==20.0.0 before SDK/MLflow imports. After changing packages restart the kernel and rerun initialization cells; do not repeat paid jobs. This does not resolve SDK v2/v3 or packaging conflicts. Use a dedicated compatible workshop kernel (Python 3.12 fallback) rather than modifying a shared Studio base environment. Python 3.13 remains experimental for SDK v2.

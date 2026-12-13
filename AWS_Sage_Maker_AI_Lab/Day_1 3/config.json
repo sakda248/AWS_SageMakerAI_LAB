@@ -1,8 +1,0 @@
-{
-  "region": "us-east-1",
-  "bucket": "YOUR_BUCKET",
-  "role": "YOUR_SAGEMAKER_EXECUTION_ROLE_ARN",
-  "team": "team01",
-  "instance": "ml.m5.large",
-  "mlflow_arn": "YOUR_TRACKING_SERVER_ARN"
-}

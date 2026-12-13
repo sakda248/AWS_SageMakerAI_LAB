@@ -21,3 +21,6 @@ for k,v in metrics.items(): print(f'{k}={v:.6f}', flush=True)
 path = Path(os.environ['SM_MODEL_DIR']); path.mkdir(parents=True, exist_ok=True)
 joblib.dump(model, path/'model.joblib')
 (path/'metrics.json').write_text(json.dumps(metrics))
+
+# Store validation labels for evaluation without cross-version model loading.
+(path / "validation-predictions.json").write_text(json.dumps(y.tolist()))

@@ -1,0 +1,10 @@
+sagemaker==2.257.9
+sagemaker-core==1.0.79
+numpy>=2.2,<3
+scikit-learn>=1.6,<2
+pandas>=2.3,<3
+joblib
+boto3
+mlflow==3.0.0
+sagemaker-mlflow
+pyarrow==20.0.0
